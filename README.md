@@ -1,6 +1,6 @@
 # US case law: The intermediate appellate courts of Pennsylvania
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Pennsylvania, United States, which global-law reads at `united-states/pennsylvania-appellate/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Pennsylvania, United States, which global-law reads at `united-states/pennsylvania/appellate/caselaw/`.
 
 Every published opinion of the intermediate appellate courts of Pennsylvania in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 115,340 decisions from 1895-11-18 to the end of the source (Pa. Super., A.3d, Pa. Commw., A.2d, Pa., Pa. D. & C., Pa. D. & C.2d, Pa. D. & C.3d).
